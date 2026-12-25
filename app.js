@@ -24,6 +24,11 @@ let kakeibo = [
 app.get("/kakeibo", (req, res) => {
   res.render('kakeibo', {data: kakeibo} );
 });
+app.get("/kakeibo/:number", (req, res) => {
+  const number = req.params.number;
+  const detail = kakeibo [ number ];
+  res.render('kakeibo_detail', {id: number, data: detail} );
+});
 
 
 // ===== サーバの起動 =====

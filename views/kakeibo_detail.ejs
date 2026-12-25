@@ -1,0 +1,21 @@
+<!Doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title><%= data.item %></title>
+</head>
+<body>
+  <h2><%= data.item %>の詳細</h2>
+  <table>
+    <tr><th>項目</th><th>データ</th></tr>
+    <tr><td>ID</td><td><%= data.id %></td></tr>
+    <tr><td>日付</td><td><%= data. date  %></td></tr>
+    <tr><td>収支</td><td><%= data. type %></td></tr>
+    <tr><td>カテゴリ</td><td><%= data. category %></td></tr>
+    <tr><td>内容</td><td><%= data. item %></td></tr>
+    <tr><td>金額</td><td><%= data. amount %></td></tr>
+    <tr><td>メモ</td><td><%= data. memo %></td></tr>
+  </table>
+  <a href="/kakeibo">一覧に戻る</a>
+</body>
+</html>
