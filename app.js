@@ -14,7 +14,17 @@ app.use(express.urlencoded({ extended: true }));
 // （これから実装する）
 
 // ===== 家計簿（/kakeibo） =====
-// （これから実装する）
+let kakeibo = [
+  { id:1, date:"2026-12-22", type:"支出", category:"交通費", item:"電車代", amount:420, memo:"" },
+  { id:2, date:"2026-12-23", type:"支出", category:"食費", item:"学食", amount:500, memo:"カレーライス" },
+  { id:3, date:"2026-12-24", type:"支出", category:"娯楽", item:"映画", amount:1500, memo:"" },
+  { id:4, date:"2026-12-25", type:"収入", category:"給料", item:"シュレディンガーのアルバイト代", amount:50000, memo:"12月分" },
+  { id:5, date:"2026-12-25", type:"収入", category:"その他", item:"理想のお小遣い", amount:100000, memo:"" },
+  ];
+app.get("/kakeibo", (req, res) => {
+  res.render('kakeibo', {data: kakeibo} );
+});
+
 
 // ===== サーバの起動 =====
 app.listen(8080, () => console.log("Example app listening on port 8080!"));

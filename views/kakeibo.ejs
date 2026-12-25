@@ -1,0 +1,23 @@
+<!Doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>【家計簿】</title>
+</head>
+<body>
+  <h2>【家計簿】</h2>
+  <table>
+    <tr><th>ID</th><th>日付</th><th>収支</th><th>カテゴリ</th><th>内容</th><th>金額</th></tr>
+      <% let number = 0 %>
+      <% for( let row of data ) { %>
+        <tr><td><%= row.id %></td>
+        <td><%= row. date %></td>
+        <td><%= row. type %></td>
+        <td><%= row. category %></td>
+        <td><a href="/kakeibo/<%= number %>"><%= row. item%></a></td>
+        <td><%= row. amount %></td></tr>
+        <% number += 1 %>
+      <% } %>
+  </table>
+</body>
+</html>
