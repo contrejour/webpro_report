@@ -28,4 +28,7 @@ node app.js
 
 ## ドキュメント
 
-- [report_plan.md](report_plan.md)：3つのシステムの対象，ページ遷移，スキーマ
+- 利用者向け仕様書：[家計簿](docs/user_kakeibo.md)
+- 管理者向け仕様書：[3つのシステム共通](docs/admin.md)
+- 開発者向け仕様書：[ガチャ履歴](docs/dev_gacha.md)，[カロリー計算](docs/dev_calorie.md)，[家計簿](docs/dev_kakeibo.md)
+- [report_plan.md](report_plan.md)：開発前に立てた計画（実装に合わせて更新済み）
