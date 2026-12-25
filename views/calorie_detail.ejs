@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title><%= data.food %></title>
+</head>
+<body>
+  <h2><%= data.food %>の詳細</h2>
+  <table>
+    <tr><th>項目</th><th>データ</th></tr>
+    <tr><td>ID</td><td><%= data.id %></td></tr>
+    <tr><td>日付</td><td><%= data.date %></td></tr>
+    <tr><td>食事</td><td><%= data.meal %></td></tr>
+    <tr><td>食べた物</td><td><%= data.food %></td></tr>
+    <tr><td>量（人前）</td><td><%= data.amount %></td></tr>
+    <tr><td>カロリー（kcal）</td><td><%= data.kcal %></td></tr>
+  </table>
+  <a href="/calorie">一覧に戻る</a>
+</body>
+</html>

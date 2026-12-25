@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>カロリー計算の新規登録</title>
+</head>
+<body>
+  <h2>カロリー計算の新規登録</h2>
+  <form action="/calorie" method="POST">
+    <label for="date">日付</label>
+    <input type="date" name="date" id="date" required><br>
+
+    <label for="meal">食事</label>
+    <select name="meal" id="meal">
+      <option value="朝食">朝食</option>
+      <option value="昼食">昼食</option>
+      <option value="夕食">夕食</option>
+      <option value="間食">間食</option>
+    </select><br>
+
+    <label for="food">食べた物</label>
+    <input type="text" name="food" id="food" required><br>
+
+    <label for="amount">量（人前）</label>
+    <input type="number" name="amount" id="amount" min="0" step="0.5" required><br>
+
+    <label for="kcal">カロリー（kcal）</label>
+    <input type="number" name="kcal" id="kcal" min="0" required><br>
+
+    <input type="submit" value="登録">
+  </form>
+  <a href="/calorie">一覧に戻る</a>
+</body>
+</html>

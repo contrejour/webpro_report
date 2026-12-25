@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>ガチャ履歴の編集</title>
+</head>
+<body>
+  <h2>ガチャ履歴の編集</h2>
+  <form action="/gacha/update/<%= id %>" method="POST">
+    <label for="date">日付</label>
+    <input type="date" name="date" id="date" value="<%= data.date %>" required><br>
+
+    <label for="game">ゲーム名</label>
+    <input type="text" name="game" id="game" value="<%= data.game %>" required><br>
+
+    <label for="banner">ガチャの名前</label>
+    <input type="text" name="banner" id="banner" value="<%= data.banner %>" required><br>
+
+    <label for="result">結果</label>
+    <input type="text" name="result" id="result" value="<%= data.result %>" required><br>
+
+    <label for="rarity">レア度</label>
+    <select name="rarity" id="rarity">
+      <option value="★5" <% if( data.rarity === "★5" ) { %>selected<% } %>>★5</option>
+      <option value="★4" <% if( data.rarity === "★4" ) { %>selected<% } %>>★4</option>
+      <option value="★3" <% if( data.rarity === "★3" ) { %>selected<% } %>>★3</option>
+    </select><br>
+
+    <label for="cost">使った石の数</label>
+    <input type="number" name="cost" id="cost" min="0" value="<%= data.cost %>" required><br>
+
+    <input type="submit" value="更新">
+  </form>
+  <a href="/gacha">一覧に戻る</a>
+</body>
+</html>

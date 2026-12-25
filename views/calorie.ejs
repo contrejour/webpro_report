@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>カロリー計算</title>
+</head>
+<body>
+  <h2>カロリー計算</h2>
+  <table>
+    <tr><th>ID</th><th>日付</th><th>食事</th><th>食べた物</th><th>カロリー（kcal）</th><th>操作</th></tr>
+      <% let number = 0 %>
+      <% for( let row of data ) { %>
+        <tr><td><%= row.id %></td>
+        <td><%= row.date %></td>
+        <td><%= row.meal %></td>
+        <td><a href="/calorie/<%= number %>"><%= row.food %></a></td>
+        <td><%= row.kcal %></td>
+        <td><a href="/calorie/edit/<%= number %>">編集</a>
+        <a href="/calorie/delete/<%= number %>">削除</a></td></tr>
+        <% number += 1 %>
+      <% } %>
+  </table>
+  <p>カロリーの合計：<%= total %>kcal</p>
+  <a href="/calorie/create">追加</a>
+</body>
+</html>

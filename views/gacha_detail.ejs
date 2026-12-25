@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title><%= data.result %></title>
+</head>
+<body>
+  <h2><%= data.result %>の詳細</h2>
+  <table>
+    <tr><th>項目</th><th>データ</th></tr>
+    <tr><td>ID</td><td><%= data.id %></td></tr>
+    <tr><td>日付</td><td><%= data.date %></td></tr>
+    <tr><td>ゲーム名</td><td><%= data.game %></td></tr>
+    <tr><td>ガチャの名前</td><td><%= data.banner %></td></tr>
+    <tr><td>結果</td><td><%= data.result %></td></tr>
+    <tr><td>レア度</td><td><%= data.rarity %></td></tr>
+    <tr><td>使った石の数</td><td><%= data.cost %></td></tr>
+  </table>
+  <a href="/gacha">一覧に戻る</a>
+</body>
+</html>

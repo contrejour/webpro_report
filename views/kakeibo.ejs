@@ -7,7 +7,7 @@
 <body>
   <h2>【家計簿】</h2>
   <table>
-    <tr><th>ID</th><th>日付</th><th>収支</th><th>カテゴリ</th><th>内容</th><th>金額</th></tr>
+    <tr><th>ID</th><th>日付</th><th>収支</th><th>カテゴリ</th><th>内容</th><th>金額</th><th>操作</th></tr>
       <% let number = 0 %>
       <% for( let row of data ) { %>
         <tr><td><%= row.id %></td>
@@ -15,10 +15,15 @@
         <td><%= row. type %></td>
         <td><%= row. category %></td>
         <td><a href="/kakeibo/<%= number %>"><%= row. item%></a></td>
-        <td><%= row. amount %></td></tr>
+        <td><%= row.amount %></td>
+        <td><a href="/kakeibo/edit/<%= number %>">編集</a>
+        <a href="/kakeibo/delete/<%= number %>">削除</a></td></tr>
         <% number += 1 %>
       <% } %>
   </table>
+  <p>収入の合計：<%= income %>円</p>
+  <p>支出の合計：<%= expense %>円</p>
+  <p>残高：<%= balance %>円</p>
   <a href="/kakeibo/create">追加</a>
 </body>
 </html>

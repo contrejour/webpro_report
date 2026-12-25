@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>家計簿の編集</title>
+</head>
+<body>
+  <h2>家計簿の編集</h2>
+  <form action="/kakeibo/update/<%= id %>" method="POST">
+    <label for="date">日付</label>
+    <input type="date" name="date" id="date" value="<%= data.date %>" required><br>
+
+    <label for="type">収支</label>
+    <select name="type" id="type">
+      <option value="支出" <% if( data.type === "支出" ) { %>selected<% } %>>支出</option>
+      <option value="収入" <% if( data.type === "収入" ) { %>selected<% } %>>収入</option>
+    </select><br>
+
+    <label for="category">カテゴリ</label>
+    <input type="text" name="category" id="category" value="<%= data.category %>" required><br>
+
+    <label for="item">内容</label>
+    <input type="text" name="item" id="item" value="<%= data.item %>" required><br>
+
+    <label for="amount">金額</label>
+    <input type="number" name="amount" id="amount" min="0" value="<%= data.amount %>" required><br>
+
+    <label for="memo">メモ</label>
+    <input type="text" name="memo" id="memo" value="<%= data.memo %>"><br>
+
+    <input type="submit" value="更新">
+  </form>
+  <a href="/kakeibo">一覧に戻る</a>
+</body>
+</html>
